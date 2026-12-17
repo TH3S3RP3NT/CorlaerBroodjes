@@ -939,3 +939,7 @@ button:disabled {
   justify-content: center;
   margin-top: 2rem;
 }
+
+.profile-menu__logout{
+  color: #b91c1c;
+}

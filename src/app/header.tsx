@@ -63,7 +63,7 @@ export function Header() {
                                     </Link>
                                     {session.user?.role === "ADMIN" && (
                                         <Link href="/admin" role="menuitem" onClick={() => setMenuOpen(false)}>
-                                            Admin dashboard
+                                            Admin
                                         </Link>
                                     )}
                                     <button
